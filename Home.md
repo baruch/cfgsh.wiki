@@ -7,3 +7,4 @@ Other interesting projects in that area:
 * [klish](http://libcode.org/projects/klish/) (a derivative of clish for all I know)
 * Quagga has a cisco-like interface though it is embedded in it and might not be easy to repurpose
 * [nsh](http://www.nmedia.net/nsh/)
+* [RouterCLI](http://routercli.sourceforge.net/)
