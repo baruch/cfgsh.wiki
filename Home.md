@@ -8,3 +8,7 @@ Other interesting projects in that area:
 * Quagga has a cisco-like interface though it is embedded in it and might not be easy to repurpose
 * [nsh](http://www.nmedia.net/nsh/)
 * [RouterCLI](http://routercli.sourceforge.net/)
+* [Perl-RouterCLI](https://github.com/jordan2175/term-routercli)
+* [CLI library](http://alexis.royer.free.fr/CLI/) for C++ and Java
+* [Cliff](https://pypi.python.org/pypi/cliff/0.2) for Python
+
